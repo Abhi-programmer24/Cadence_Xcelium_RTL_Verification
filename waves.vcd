@@ -1,0 +1,162 @@
+$date
+    Sep  3, 2026  16:59:31
+$end
+$version
+    TOOL:	xmsim(64)	22.09-s003
+$end
+$timescale
+    1 ns
+$end
+
+$scope module tb_decoder $end
+$var reg       1 !    en $end
+$var reg       3 "    a [2:0] $end
+$var wire      8 #    y [7:0] $end
+$var integer  32 $    errors $end
+$var integer  32 %    i $end
+
+$scope module dut $end
+$var wire      1 &    en  $end
+$var wire      3 '    a [2:0] $end
+$var reg       8 (    y [7:0] $end
+$upscope $end
+
+
+$scope task check_output $end
+$var reg       8 )    expected [7:0] $end
+$upscope $end
+
+$upscope $end
+
+$enddefinitions $end
+$dumpvars
+0!
+b0 "
+b0 #
+b0 $
+b0 %
+0&
+b0 '
+b0 (
+bx )
+$end
+#10
+b0 )
+#11
+b1 %
+b1 "
+b1 '
+#22
+b10 %
+b10 "
+b10 '
+#33
+b11 %
+b11 "
+b11 '
+#44
+b100 %
+b100 "
+b100 '
+#55
+b101 %
+b101 "
+b101 '
+#66
+b110 %
+b110 "
+b110 '
+#77
+b111 %
+b111 "
+b111 '
+#88
+b1000 %
+1!
+b0 %
+b0 "
+b0 '
+1&
+b1 (
+b1 #
+#98
+b1 )
+#99
+b1 %
+b1 "
+b1 '
+b10 (
+b10 #
+#109
+b10 )
+#110
+b10 %
+b10 "
+b10 '
+b100 (
+b100 #
+#120
+b100 )
+#121
+b11 %
+b11 "
+b11 '
+b1000 (
+b1000 #
+#131
+b1000 )
+#132
+b100 %
+b100 "
+b100 '
+b10000 (
+b10000 #
+#142
+b10000 )
+#143
+b101 %
+b101 "
+b101 '
+b100000 (
+b100000 #
+#153
+b100000 )
+#154
+b110 %
+b110 "
+b110 '
+b1000000 (
+b1000000 #
+#164
+b1000000 )
+#165
+b111 %
+b111 "
+b111 '
+b10000000 (
+b10000000 #
+#175
+b10000000 )
+#176
+b1000 %
+b101 "
+b101 '
+b100000 (
+b100000 #
+#186
+b100000 )
+#187
+0!
+0&
+b0 (
+b0 #
+#197
+b0 )
+#198
+1!
+1&
+b100000 (
+b100000 #
+#208
+b100000 )
+#219

@@ -1,86 +1,71 @@
 xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
-TOOL:	xrun(64)	22.09-s003: Started on Aug 24, 2026 at 12:53:25 IST
+TOOL:	xrun(64)	22.09-s003: Started on Sep 03, 2026 at 16:56:00 IST
 xrun
-	asynch_counter.v
-	tb_asynch_counter.v
 	-access +rwc
-Recompiling... reason: file './asynch_counter.v' is newer than expected.
-	expected: Mon Aug 24 12:51:54 2026
-	actual:   Mon Aug 24 12:53:04 2026
-file: asynch_counter.v
-	module worklib.t_ff:v
-		errors: 0, warnings: 0
-	module worklib.asynch_counter:v
+	-f files.f
+		decoder.v
+		tb_decoder.v
+	-gui
+Recompiling... reason: file './tb_decoder.v' is newer than expected.
+	expected: Thu Sep  3 16:46:21 2026
+	actual:   Thu Sep  3 16:55:42 2026
+file: tb_decoder.v
+	module worklib.tb_decoder:v
 		errors: 0, warnings: 0
 		Caching library 'worklib' ....... Done
 	Elaborating the design hierarchy:
 	Top level design units:
-		tb_asynch_counter
+		tb_decoder
 	Building instance overlay tables: .................... Done
 	Generating native compiled code:
-		worklib.t_ff:v <0x16d9b87e>
-			streams:   2, words:   457
-		worklib.asynch_counter:v <0x310440f6>
-			streams:   1, words:   192
-		worklib.tb_asynch_counter:v <0x6a6586de>
-			streams:   6, words:  5804
+		worklib.decoder:v <0x2186d513>
+			streams:   1, words:   618
+		worklib.tb_decoder:v <0x2835d79a>
+			streams:   5, words:  9215
 	Building instance specific data structures.
-t_ff ff1(.clk(count[o]),.rstn(rstn),.q(count[1]));
-                    |
-xmelab: *W,CSINFI (./asynch_counter.v,15|20): implicit wire has no fanin (tb_asynch_counter.uut.o).
 	Loading native compiled code:     .................... Done
 	Design hierarchy summary:
-		                 Instances  Unique
-		Modules:                 5       3
-		Registers:               5       3
-		Scalar wires:            7       -
-		Always blocks:           3       1
-		Initial blocks:          3       3
-		Pseudo assignments:      3       3
-		Simulation timescale:  1ps
-	Writing initial simulation snapshot: worklib.tb_asynch_counter:v
-Loading snapshot worklib.tb_asynch_counter:v .................... Done
+		             Instances  Unique
+		Modules:             2       2
+		Registers:           6       6
+		Scalar wires:        1       -
+		Vectored wires:      2       -
+		Always blocks:       1       1
+		Initial blocks:      2       2
+		Pseudo assignments:  2       2
+	Writing initial simulation snapshot: worklib.tb_decoder:v
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
 xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm tb_decoder.a tb_decoder.en tb_decoder.y
+Created probe 1
 xcelium> run
-time =0 | reset = 0 | clk = 0 | count = 000 (0)
-time =5000 | reset = 0 | clk = 1 | count = 000 (0)
-time =10000 | reset = 0 | clk = 0 | count = 000 (0)
-time =15000 | reset = 0 | clk = 1 | count = 000 (0)
-time =20000 | reset = 0 | clk = 0 | count = 000 (0)
-time =25000 | reset = 1 | clk = 1 | count = 000 (0)
-time =30000 | reset = 1 | clk = 0 | count = 001 (1)
-time =35000 | reset = 1 | clk = 1 | count = 001 (1)
-time =40000 | reset = 1 | clk = 0 | count = 000 (0)
-time =45000 | reset = 1 | clk = 1 | count = 000 (0)
-time =50000 | reset = 1 | clk = 0 | count = 001 (1)
-time =55000 | reset = 1 | clk = 1 | count = 001 (1)
-time =60000 | reset = 1 | clk = 0 | count = 000 (0)
-time =65000 | reset = 1 | clk = 1 | count = 000 (0)
-time =70000 | reset = 1 | clk = 0 | count = 001 (1)
-time =75000 | reset = 1 | clk = 1 | count = 001 (1)
-time =80000 | reset = 1 | clk = 0 | count = 000 (0)
-time =85000 | reset = 1 | clk = 1 | count = 000 (0)
-time =90000 | reset = 1 | clk = 0 | count = 001 (1)
-time =95000 | reset = 1 | clk = 1 | count = 001 (1)
-time =100000 | reset = 1 | clk = 0 | count = 000 (0)
-time =105000 | reset = 1 | clk = 1 | count = 000 (0)
-time =110000 | reset = 1 | clk = 0 | count = 001 (1)
-time =115000 | reset = 1 | clk = 1 | count = 001 (1)
-time =120000 | reset = 1 | clk = 0 | count = 000 (0)
-time =125000 | reset = 0 | clk = 1 | count = 000 (0)
-time =130000 | reset = 0 | clk = 0 | count = 000 (0)
-time =135000 | reset = 0 | clk = 1 | count = 000 (0)
-time =140000 | reset = 1 | clk = 0 | count = 001 (1)
-time =145000 | reset = 1 | clk = 1 | count = 001 (1)
-time =150000 | reset = 1 | clk = 0 | count = 000 (0)
-time =155000 | reset = 1 | clk = 1 | count = 000 (0)
-time =160000 | reset = 1 | clk = 0 | count = 001 (1)
-time =165000 | reset = 1 | clk = 1 | count = 001 (1)
-time =170000 | reset = 1 | clk = 0 | count = 000 (0)
-time =175000 | reset = 1 | clk = 1 | count = 000 (0)
-time =180000 | reset = 1 | clk = 0 | count = 001 (1)
-time =185000 | reset = 1 | clk = 1 | count = 001 (1)
-Simulation complete via $finish(1) at time 190 NS + 0
-./tb_asynch_counter.v:29 	$finish;
-xcelium> exit
-TOOL:	xrun(64)	22.09-s003: Exiting on Aug 24, 2026 at 12:53:27 IST  (total: 00:00:02)
+=== Starting 3:8 Behavioral Decoder Testbench ===
+[11] PASS : en=0 a=000 -> y=00000000
+[22] PASS : en=0 a=001 -> y=00000000
+[33] PASS : en=0 a=010 -> y=00000000
+[44] PASS : en=0 a=011 -> y=00000000
+[55] PASS : en=0 a=100 -> y=00000000
+[66] PASS : en=0 a=101 -> y=00000000
+[77] PASS : en=0 a=110 -> y=00000000
+[88] PASS : en=0 a=111 -> y=00000000
+[99] PASS : en=1 a=000 -> y=00000001
+[110] PASS : en=1 a=001 -> y=00000010
+[121] PASS : en=1 a=010 -> y=00000100
+[132] PASS : en=1 a=011 -> y=00001000
+[143] PASS : en=1 a=100 -> y=00010000
+[154] PASS : en=1 a=101 -> y=00100000
+[165] PASS : en=1 a=110 -> y=01000000
+[176] PASS : en=1 a=111 -> y=10000000
+[187] PASS : en=1 a=101 -> y=00100000
+[198] PASS : en=0 a=101 -> y=00000000
+[209] PASS : en=1 a=101 -> y=00100000
+=== ALL TESTS PASSED ===
+Simulation complete via $finish(1) at time 219 NS + 0
+./tb_decoder.v:73         $finish;
+xcelium> 

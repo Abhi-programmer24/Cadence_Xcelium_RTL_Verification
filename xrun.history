@@ -1,3 +1,2 @@
-s1(24Aug2026:12:51:00):  xrun asynch_counter.v tb_asynch_counter.v -access +rwc 
-s2(24Aug2026:12:52:16):  xrun asynch_counter.v tb_asynch_counter.v -access +rwc 
-s3(24Aug2026:12:53:25):  xrun asynch_counter.v tb_asynch_counter.v -access +rwc 
+s1(03Sep2026:16:54:46):  xrun -access +rwc -f files.f -gui 
+s2(03Sep2026:16:56:00):  xrun -access +rwc -f files.f -gui 
